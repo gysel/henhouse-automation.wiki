@@ -43,3 +43,7 @@ Install Java:
 Instructions inspired by: http://www.makeuseof.com/tag/getting-started-openhab-home-automation-raspberry-pi/
 
 `wget -qO - 'https://bintray.com/user/downloadSubjectPublicKey?username=openhab' | sudo apt-key add - ; echo "deb http://dl.bintray.com/openhab/apt-repo stable main" | sudo tee /etc/apt/sources.list.d/openhab.list ; sudo apt-get update`
+
+Install OpenHAB:
+
+`sudo apt-get install openhab-addon-binding-astro openhab-addon-binding-gpio openhab-addon-binding-http openhab-addon-binding-ntp openhab-addon-binding-weather openhab-addon-persistence-db4o openhab-addon-persistence-logging openhab-addon-persistence-rrd4j openhab-addon-binding-exec openhab-addon-action-astro`
