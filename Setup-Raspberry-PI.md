@@ -1,35 +1,35 @@
 # Basics
 
-  sudo raspi-config
+`sudo raspi-config`
 
 * Expand the filesystem
 * Set a hostname
 
-  sudo reboot
+`sudo reboot`
 
 ## General software
 
-  sudo apt-get install vim
+`sudo apt-get install vim`
 
 # WiFi
 
 Scan for networks:
 
-  sudo iwlist wlan0 scan
+`sudo iwlist wlan0 scan`
 
 Add your network:
 
-  sudo vim /etc/wpa_supplicant/wpa_supplicant.conf
+`sudo vim /etc/wpa_supplicant/wpa_supplicant.conf`
 
 Add your WiFi information:
 
-  network={
-      ssid="my-ssid"
-      psk="my-key"
-  }
+    network={
+        ssid="my-ssid"
+        psk="my-key"
+    }
 
 And reboot your Pi.
 
-  sudo reboot
+`sudo reboot`
 
 # Install OpenHAB
