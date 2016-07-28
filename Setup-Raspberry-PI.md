@@ -6,6 +6,7 @@
 * Set a hostname
 
 `sudo cp /usr/share/zoneinfo/Europe/Zurich /etc/localtime`
+
 `sudo reboot`
 
 ## General software
