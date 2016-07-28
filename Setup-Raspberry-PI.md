@@ -47,3 +47,18 @@ Instructions inspired by: http://www.makeuseof.com/tag/getting-started-openhab-h
 Install OpenHAB:
 
 `sudo apt-get install openhab-addon-binding-astro openhab-addon-binding-gpio openhab-addon-binding-http openhab-addon-binding-ntp openhab-addon-binding-weather openhab-addon-persistence-db4o openhab-addon-persistence-logging openhab-addon-persistence-rrd4j openhab-addon-binding-exec openhab-addon-action-astro`
+
+Configure OpenHAB:
+
+    sudo chown -hR openhab:openhab /etc/openhab
+    sudo chown -hR openhab:openhab /usr/share/openhab
+    sudo update-rc.d openhab defaults
+    sudo systemctl enable openhab.service
+    sudo adduser openhab gpio
+
+`sudo vim /etc/default/openhab`
+
+Update the following line:
+
+`JAVA_ARGS=-Djna.boot.library.path=/usr/lib/jni`
+
