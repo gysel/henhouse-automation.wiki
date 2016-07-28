@@ -62,3 +62,41 @@ Update the following line:
 
 `JAVA_ARGS=-Djna.boot.library.path=/usr/lib/jni`
 
+# Install Samba to ease management of OpenHAB
+
+
+`sudo apt-get install samba samba-common-bin`
+
+To open the smb config:
+`sudo vim /etc/samba/smb.conf`
+
+Enable WINS support, disable the printers and add the following config:
+
+    [OpenHAB Home]
+     comment= OpenHAB Home
+     path=/usr/share/openhab
+     browseable=Yes
+     writeable=Yes
+     only guest=no
+     create mask=0777
+     directory mask=0777
+     public=no
+    [OpenHAB Config]
+     comment= OpenHAB Site Config
+     path=/etc/openhab
+     browseable=Yes
+     writeable=Yes
+     only guest=no
+     create mask=0777
+     directory mask=0777
+     public=no
+
+Set a samba password:
+
+`sudo smbpasswd -a openhab`
+
+Enable and restart:
+
+    sudo update-rc.d smbd enable
+    sudo update-rc.d nmbd enable
+    sudo service smbd restart
