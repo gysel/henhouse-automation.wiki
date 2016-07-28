@@ -35,3 +35,11 @@ And reboot your Pi.
 `sudo reboot`
 
 # Install OpenHAB
+
+Install Java:
+
+`sudo apt-get update && sudo apt-get install oracle-java8-jdk`
+
+Instructions inspired by: http://www.makeuseof.com/tag/getting-started-openhab-home-automation-raspberry-pi/
+
+`wget -qO - 'https://bintray.com/user/downloadSubjectPublicKey?username=openhab' | sudo apt-key add - ; echo "deb http://dl.bintray.com/openhab/apt-repo stable main" | sudo tee /etc/apt/sources.list.d/openhab.list ; sudo apt-get update`
