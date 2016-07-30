@@ -60,7 +60,8 @@ Configure OpenHAB:
 
 Update the following line:
 
-`JAVA_ARGS=-Djna.boot.library.path=/usr/lib/jni`
+`JAVA_ARGS=-Djna.boot.library.path=/usr/lib/jni -Duser.timezone=Europe/Zurich`
+    
 
 # Install Samba to ease management of OpenHAB
 
